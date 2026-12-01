@@ -1,0 +1,78 @@
+{
+  "name": "htf-actor-mcp-launcher",
+  "version": "0.2.0",
+  "publisher": "Howth Technology Factory",
+  "license": "MIT",
+  "licenseScope": "Standalone launcher code and presets in this repository. The hosted Actors retain their own terms.",
+  "runtime": {
+    "package": "@apify/actors-mcp-server",
+    "version": "0.23.0",
+    "node": ">=22.0.0",
+    "upstream": "https://github.com/apify/apify-mcp-server"
+  },
+  "presetCount": 36,
+  "inventoryVerifiedAt": "2026-11-30T21:52:59.539Z",
+  "verification": {
+    "checkedAt": "2026-11-30T15:48:44.674Z",
+    "scope": "Representative stdio observation for the unchanged launcher code and pinned runtime. No Actor execution.",
+    "actor": "apifmcpfactory/eu-vat-validator",
+    "initialize": true,
+    "actorToolExposed": true,
+    "toolsCalled": 0,
+    "clineInstallationVerified": false,
+    "dockerGatewayVerified": false
+  },
+  "sourceHistory": {
+    "repository": "https://github.com/apifymcpfactory-droid/mcp-factory-servers",
+    "commit": "4d806a81b4e9fe24988757941f16de8d1ab5621f",
+    "directory": "launcher"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1081,
+      "sha256": "fc02790054858c4fb9da3c507cd076db9aa8f15592b79167a80e9113ad9bf9a0"
+    },
+    {
+      "path": "bin/htf-actors.cjs",
+      "bytes": 3717,
+      "sha256": "ebd393d105e854262a9df34b0e7448b2a8c22eb9b9334ec742df576158df88ae"
+    },
+    {
+      "path": "test/launcher.test.cjs",
+      "bytes": 1844,
+      "sha256": "39d45cc396f93fc08be438a747a59321178fbee2785875e7f310309e63145a52"
+    },
+    {
+      "path": "llms-install.md",
+      "bytes": 1393,
+      "sha256": "16aa0fe9be4669b9ff47d987f806cae42dcc1ef52cf24dc278748322ae34f4b6"
+    },
+    {
+      "path": "package.json",
+      "bytes": 449,
+      "sha256": "05fb555f5ae40d232af425a8820ab72f6ca476431bdbffe626f3a0a0deff4b6a"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 126342,
+      "sha256": "35eb92a312976bd16dec6ace85308f3a468c6183c9266c3d42f4794572e91ccb"
+    },
+    {
+      "path": "actors.json",
+      "bytes": 14840,
+      "sha256": "3afe6e4fdb4cbea56130afa4052d0aef97ffd72f9057bf300ed6660ffc27d9ff"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 26,
+      "sha256": "9c35212116ee03d350e92794895dc660aeab38c2ef987aa1f311c0d5519c37ba"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4321,
+      "sha256": "abd6464981410a9be108d1e6056a0ebdc2df2163ced0dfc28b72a0d1fbf296ad"
+    }
+  ],
+  "supportUrl": "https://howthtechnologyfactory.pro/contact.html"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "htf-actor-mcp-launcher",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Select verified HTF Actor presets for native remote MCP or the official Apify stdio runtime.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "htf-actor-mcp": "bin/htf-actors.cjs"
+  },
+  "scripts": {
+    "test": "node --test test/launcher.test.cjs"
+  },
+  "dependencies": {
+    "@apify/actors-mcp-server": "0.23.0"
+  }
+}

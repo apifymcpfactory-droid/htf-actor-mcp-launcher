@@ -1,0 +1,295 @@
+{
+  "generatedAt": "2026-12-01T00:01:05.866Z",
+  "inventoryAt": "2026-11-30T21:52:59.539Z",
+  "owner": "apifmcpfactory",
+  "actors": [
+    {
+      "name": "tech-stack-detector",
+      "title": "Website Technology Detector | HTF Agentic",
+      "actor": "apifmcpfactory/tech-stack-detector",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector",
+      "productUrl": "https://apify.com/apifmcpfactory/tech-stack-detector",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/tech-stack-detector.html"
+    },
+    {
+      "name": "eu-vat-validator",
+      "title": "EU VAT Validator (VIES) | HTF Agentic",
+      "actor": "apifmcpfactory/eu-vat-validator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+      "productUrl": "https://apify.com/apifmcpfactory/eu-vat-validator",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/eu-vat-validator.html"
+    },
+    {
+      "name": "llms-txt-checker",
+      "title": "llms.txt Checker: AI Readiness Audit | HTF Agentic",
+      "actor": "apifmcpfactory/llms-txt-checker",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-checker",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/llms-txt-checker.html"
+    },
+    {
+      "name": "llms-txt-generator",
+      "title": "llms.txt Generator | HTF Agentic",
+      "actor": "apifmcpfactory/llms-txt-generator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-generator",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/llms-txt-generator.html"
+    },
+    {
+      "name": "pdf-toolkit",
+      "title": "PDF Toolkit | HTF Agentic",
+      "actor": "apifmcpfactory/pdf-toolkit",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+      "productUrl": "https://apify.com/apifmcpfactory/pdf-toolkit",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html"
+    },
+    {
+      "name": "llms-txt-suite",
+      "title": "llms.txt Suite | HTF Agentic",
+      "actor": "apifmcpfactory/llms-txt-suite",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite",
+      "productUrl": "https://apify.com/apifmcpfactory/llms-txt-suite",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html"
+    },
+    {
+      "name": "sanctions-screening",
+      "title": "Sanctions Screening | HTF Agentic",
+      "actor": "apifmcpfactory/sanctions-screening",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening",
+      "productUrl": "https://apify.com/apifmcpfactory/sanctions-screening",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/sanctions-screening.html"
+    },
+    {
+      "name": "iban-validator",
+      "title": "IBAN Validator | HTF Agentic",
+      "actor": "apifmcpfactory/iban-validator",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator",
+      "productUrl": "https://apify.com/apifmcpfactory/iban-validator",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/iban-validator.html"
+    },
+    {
+      "name": "email-domain-checker",
+      "title": "Email & Domain Auth Checker | HTF Agentic",
+      "actor": "apifmcpfactory/email-domain-checker",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker",
+      "productUrl": "https://apify.com/apifmcpfactory/email-domain-checker",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/email-domain-checker.html"
+    },
+    {
+      "name": "domain-health-audit",
+      "title": "Domain Health Audit | HTF Agentic",
+      "actor": "apifmcpfactory/domain-health-audit",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit",
+      "productUrl": "https://apify.com/apifmcpfactory/domain-health-audit",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/domain-health-audit.html"
+    },
+    {
+      "name": "jobs-api-all-sources",
+      "title": "Jobs API - All Sources | HTF Agentic",
+      "actor": "apifmcpfactory/jobs-api-all-sources",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources",
+      "productUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html"
+    },
+    {
+      "name": "workday-jobs-api",
+      "title": "Workday Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/workday-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/workday-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/workday-jobs-api.html"
+    },
+    {
+      "name": "accenture-jobs-api",
+      "title": "Accenture Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/accenture-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/accenture-jobs-api.html"
+    },
+    {
+      "name": "homedepot-jobs-api",
+      "title": "Home Depot Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/homedepot-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/homedepot-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/homedepot-jobs-api.html"
+    },
+    {
+      "name": "target-jobs-api",
+      "title": "Target Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/target-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/target-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/target-jobs-api.html"
+    },
+    {
+      "name": "bankofamerica-jobs-api",
+      "title": "Bank of America Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/bankofamerica-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/bankofamerica-jobs-api.html"
+    },
+    {
+      "name": "lowes-jobs-api",
+      "title": "Lowe's Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/lowes-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/lowes-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/lowes-jobs-api.html"
+    },
+    {
+      "name": "walmart-jobs-api",
+      "title": "Walmart Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/walmart-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/walmart-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/walmart-jobs-api.html"
+    },
+    {
+      "name": "ups-jobs-api",
+      "title": "UPS Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/ups-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/ups-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/ups-jobs-api.html"
+    },
+    {
+      "name": "wellsfargo-jobs-api",
+      "title": "Wells Fargo Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/wellsfargo-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/wellsfargo-jobs-api.html"
+    },
+    {
+      "name": "teleperformancebenelux-jobs-api",
+      "title": "Teleperformance Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/teleperformancebenelux-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/teleperformancebenelux-jobs-api.html"
+    },
+    {
+      "name": "twilio-jobs-api",
+      "title": "Twilio Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/twilio-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/twilio-jobs-api.html"
+    },
+    {
+      "name": "wise-jobs-api",
+      "title": "Wise Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/wise-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/wise-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/wise-jobs-api.html"
+    },
+    {
+      "name": "tripadvisor-jobs-api",
+      "title": "Tripadvisor Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/tripadvisor-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/tripadvisor-jobs-api.html"
+    },
+    {
+      "name": "taketwo-jobs-api",
+      "title": "Take-Two Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/taketwo-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/taketwo-jobs-api.html"
+    },
+    {
+      "name": "dropbox-jobs-api",
+      "title": "Dropbox Jobs API | HTF Agentic",
+      "actor": "apifmcpfactory/dropbox-jobs-api",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api",
+      "productUrl": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/dropbox-jobs-api.html"
+    },
+    {
+      "name": "htf-instagram-discovery",
+      "title": "Instagram Content Test Planner | HTF Agentic",
+      "actor": "apifmcpfactory/htf-instagram-discovery",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery",
+      "productUrl": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html"
+    },
+    {
+      "name": "food-venue-review",
+      "title": "UK Food Venue Finder | HTF Agentic",
+      "actor": "apifmcpfactory/food-venue-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review",
+      "productUrl": "https://apify.com/apifmcpfactory/food-venue-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html"
+    },
+    {
+      "name": "employer-job-change-monitor",
+      "title": "Employer Job Change Monitor | HTF Agentic",
+      "actor": "apifmcpfactory/employer-job-change-monitor",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor",
+      "productUrl": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html"
+    },
+    {
+      "name": "legal-entity-identity-review",
+      "title": "Legal Entity Identity Review | HTF Agentic",
+      "actor": "apifmcpfactory/legal-entity-identity-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review",
+      "productUrl": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html"
+    },
+    {
+      "name": "website-business-contact-review",
+      "title": "Website Business Contact Review | HTF Agentic",
+      "actor": "apifmcpfactory/website-business-contact-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review",
+      "productUrl": "https://apify.com/apifmcpfactory/website-business-contact-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html"
+    },
+    {
+      "name": "tiktok-discovery-review",
+      "title": "TikTok Discovery Change Review | HTF Agentic",
+      "actor": "apifmcpfactory/tiktok-discovery-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review",
+      "productUrl": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html"
+    },
+    {
+      "name": "google-search-position-review",
+      "title": "Google Search Position Review | HTF Agentic",
+      "actor": "apifmcpfactory/google-search-position-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review",
+      "productUrl": "https://apify.com/apifmcpfactory/google-search-position-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/google-search-position-review.html"
+    },
+    {
+      "name": "facebook-post-change-review",
+      "title": "Facebook Page Post Change Review | HTF Agentic",
+      "actor": "apifmcpfactory/facebook-post-change-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review",
+      "productUrl": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/facebook-post-change-review.html"
+    },
+    {
+      "name": "youtube-video-review",
+      "title": "YouTube Video Review Queue | HTF Agentic",
+      "actor": "apifmcpfactory/youtube-video-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review",
+      "productUrl": "https://apify.com/apifmcpfactory/youtube-video-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/youtube-video-review.html"
+    },
+    {
+      "name": "google-maps-place-review",
+      "title": "Google Maps Place ID Review | HTF Agentic",
+      "actor": "apifmcpfactory/google-maps-place-review",
+      "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review",
+      "productUrl": "https://apify.com/apifmcpfactory/google-maps-place-review",
+      "guideUrl": "https://howthtechnologyfactory.pro/products/google-maps-place-review.html"
+    }
+  ]
+}
