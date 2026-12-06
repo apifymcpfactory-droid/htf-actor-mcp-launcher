@@ -18,8 +18,14 @@ test('launcher delegates exact selections to the pinned stdio runtime without a 
   assert.throws(()=>launcher.runtimePlan(entries,'runtime/dist/index.js',{name:'@apify/actors-mcp-server',version:'0.24.0'}), /reviewed version/);
 });
 test('only necessary environment values reach the upstream runtime', () => {
-  const env=launcher.minimalEnvironment({PATH:'test-path',APIFY_TOKEN:'fake-test-token',GITHUB_TOKEN:'must-not-leak',AWS_SECRET_ACCESS_KEY:'must-not-leak'});
-  assert.equal(env.APIFY_TOKEN,'fake-test-token');
+  const syntheticCredential = 'placeholder-for-offline-test';
+  const env=launcher.minimalEnvironment({
+    PATH: '/test/bin',
+    APIFY_TOKEN: syntheticCredential,
+    GITHUB_TOKEN: syntheticCredential,
+    AWS_SECRET_ACCESS_KEY: syntheticCredential
+  });
+  assert.equal(env.APIFY_TOKEN, syntheticCredential);
   assert.equal(env.GITHUB_TOKEN,undefined);
   assert.equal(env.AWS_SECRET_ACCESS_KEY,undefined);
   assert.equal(env.TELEMETRY_ENABLED,'false');

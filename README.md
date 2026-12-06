@@ -1,6 +1,6 @@
 # HTF Actor MCP Launcher
 
-Choose HTF Actors for an MCP client without copying long tool-selection URLs. This small open-source launcher generates native remote configurations or starts the official Apify local stdio server with explicit Actor selection. Howth Technology Factory supplies the presets and launcher; Apify supplies the MCP runtime and hosts the Actors.
+Choose HTF Actors for an MCP client without copying long tool-selection URLs. This small open-source launcher generates native remote configurations or starts the official Apify Model Context Protocol (MCP) server over local stdio with explicit Actor selection. Howth Technology Factory supplies the presets and launcher; Apify supplies the MCP runtime and hosts the Actors.
 
 This launcher provides 36 presets for the official Apify MCP runtime. Apify hosts the Actors and handles execution and billing.
 

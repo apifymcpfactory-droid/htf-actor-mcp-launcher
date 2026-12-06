@@ -40,8 +40,8 @@
     },
     {
       "path": "test/launcher.test.cjs",
-      "bytes": 1844,
-      "sha256": "39d45cc396f93fc08be438a747a59321178fbee2785875e7f310309e63145a52"
+      "bytes": 1946,
+      "sha256": "24e5a987c810ea743f488afa885604f63fd6dc3e713267c0318f70d9192248cc"
     },
     {
       "path": "llms-install.md",
@@ -70,8 +70,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4321,
-      "sha256": "abd6464981410a9be108d1e6056a0ebdc2df2163ced0dfc28b72a0d1fbf296ad"
+      "bytes": 4355,
+      "sha256": "ff185768f6e481764adb23d0f416fd03b9d15175bfd46035d25a283eeb85a3d9"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 485,
+      "sha256": "2c7e5cef78dc25cc4bcac3b9656b177750dd604031c4d8cc789e4c904762fc52"
     }
   ],
   "supportUrl": "https://howthtechnologyfactory.pro/contact.html"
