@@ -6,6 +6,14 @@ This launcher provides 36 presets for the official Apify MCP runtime. Apify host
 
 Verification on 30 November 2026: the launcher initialized the official Apify runtime 0.23.0 over stdio and listed the EU VAT Validator Actor tool plus Apify's supporting run/result tools. No Actor tool was executed. Offline selection, argument and environment-isolation checks also pass. Cline installation and Docker gateway compatibility have not been verified.
 
+## Evaluate a workflow before connecting
+
+- **Domain Health Audit** (`domain-health-audit`). [Review a fictional website migration handoff](https://howthtechnologyfactory.pro/insights/website-migration-batch-signoff.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261207-hol-launcher-001&utm_content=hol-launcher-domain-example-01&htf_campaign=HTF-20261207-HOL-LAUNCHER-001&htf_product=domain-health-audit&htf_post=hol-launcher-domain-example-01) and see what DNS, certificate and email-routing evidence a client can review.
+- **PDF Toolkit** (`pdf-toolkit`). [Estimate the cost of a planned PDF batch](https://howthtechnologyfactory.pro/products/pdf-toolkit.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261207-hol-launcher-001&utm_content=hol-launcher-pdf-example-01&htf_campaign=HTF-20261207-HOL-LAUNCHER-001&htf_product=pdf-toolkit&htf_post=hol-launcher-pdf-example-01#pdf-batch-cost) before choosing a sample or running your own files.
+- **Jobs API All Sources** (`jobs-api-all-sources`). [Inspect a sample across three supported employer boards](https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html?utm_source=github&utm_medium=referral&utm_campaign=htf-20261207-hol-launcher-001&utm_content=hol-launcher-jobs-example-01&htf_campaign=HTF-20261207-HOL-LAUNCHER-001&htf_product=jobs-api-all-sources&htf_post=hol-launcher-jobs-example-01#evaluate-mixed-job-boards) and check the proposed input and current marketplace pricing.
+
+The [buyer catalogue in JSON](https://howthtechnologyfactory.pro/insights/apify-buyer-offers.json) records more evaluation, pricing and connection routes. Check that the Actor you select appears in this launcher's `--list` output before using `--config`. Review the proposed inputs and charge before authorising any run.
+
 ## Choose a connection
 
 Node.js 22 or later is required. The remote configuration generator has no dependency installation step:
